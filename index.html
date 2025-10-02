@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="build/css/style.css" />
+
     <title>Document</title>
   </head>
   <body>
@@ -11,22 +12,28 @@
       <div class="container">
         <nav class="links">
           <ul class="links__list">
-            <li class="links__item">Product Details</li>
-            <li class="links__item links__item--active">Rating & Reviews</li>
-            <li class="links__item">FAQs</li>
+            <li class="links__item" data-target="product">Product Details</li>
+            <li class="links__item" data-target="reviews-list">
+              Rating & Reviews
+            </li>
+            <li class="links__item" data-target="faqs">FAQs</li>
           </ul>
         </nav>
 
-        <section class="reviews">
+        <section class="reviews tab-content" id="reviews-list">
           <div class="reviews__header">
             <div class="reviews__title">
-              <h2 class="reviews__title-main">All Reviews</h2>
-              <p class="reviews__title-count">(451)</p>
+              <h2 class="reviews__title-main">
+                All Reviews <span>(451)</span>
+              </h2>
             </div>
             <div class="reviews__actions">
-              <button class="reviews__action reviews__action--filter">
-                <img src="images/icn_filter.png" alt="" />
-              </button>
+              <div>
+                <button class="reviews__action reviews__action--filter">
+                  <img src="images/icn_filter.png" alt="" />
+                </button>
+              </div>
+
               <button class="reviews__action reviews__action--latest">
                 <p>Latest</p>
                 <img src="images/icn_arrowdown.png" alt="" />
@@ -38,378 +45,544 @@
           </div>
 
           <div class="reviews__list">
-            <article class="review">
-              <div class="review__content">
-                <div class="review__main-content">
-                  <div class="review__rating">
-                    <div class="review__stars">
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_half-star.png" alt="" />
-                    </div>
-                    <img src="images/icn_dots.png" alt="" />
-                  </div>
-                  <header class="review__header">
-                    <h3 class="review__author">Samantha D.</h3>
-                    <img src="images/icn_tick.png" alt="" />
-                  </header>
-                  <div class="review__body">
-                    <p>
-                      "I absolutely love this t-shirt! The design is unique and
-                      the fabric feels so comfortable. As a fellow designer, I
-                      appreciate the attention to detail. It's become my
-                      favorite go-to shirt."
-                    </p>
-                  </div>
+            <div class="review">
+              <div class="review__rating">
+                <div class="review__stars">
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_half-star.png" alt="" />
                 </div>
+                <img src="images/icn_dots.png" alt="" />
               </div>
+              <div class="review__header">
+                <h3 class="review__author">Samantha D.</h3>
+                <img src="images/icn_tick.png" alt="" />
+              </div>
+              <p class="review__body">
+                "I absolutely love this t-shirt! The design is unique and the
+                fabric feels so comfortable. As a fellow designer, I appreciate
+                the attention to detail. It's become my favorite go-to shirt."
+              </p>
+              <p class="review__footer">Posted on August 14, 2023</p>
+            </div>
 
-              <footer class="review__footer">
-                <span>Posted on August 14, 2023</span>
-              </footer>
-            </article>
-            <article class="review">
-              <div class="review__content">
-                <div class="review__main-content">
-                  <div class="review__rating">
-                    <div class="review__stars">
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                    </div>
-                    <img src="images/icn_dots.png" alt="" />
-                  </div>
-                  <header class="review__header">
-                    <h3 class="review__author">Alex M.</h3>
-                    <img src="images/icn_tick.png" alt="" />
-                  </header>
-                  <div class="review__body">
-                    <p>
-                      "The t-shirt exceeded my expectations! The colors are
-                      vibrant and the print quality is top-notch. Being a UI/UX
-                      designer myself, I'm quite picky about aesthetics, and
-                      this t-shirt definitely gets a thumbs up from me."
-                    </p>
-                  </div>
+            <div class="review">
+              <div class="review__rating">
+                <div class="review__stars">
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
                 </div>
+                <img src="images/icn_dots.png" alt="" />
               </div>
+              <div class="review__header">
+                <h3 class="review__author">Alex M.</h3>
+                <img src="images/icn_tick.png" alt="" />
+              </div>
+              <p class="review__body">
+                "The t-shirt exceeded my expectations! The colors are vibrant
+                and the print quality is top-notch. Being a UI/UX designer
+                myself, I'm quite picky about aesthetics, and this t-shirt
+                definitely gets a thumbs up from me."
+              </p>
+              <p class="review__footer">Posted on August 15, 2023</p>
+            </div>
 
-              <footer class="review__footer">
-                <span>Posted on August 15, 2023</span>
-              </footer>
-            </article>
-            <article class="review">
-              <div class="review__content">
-                <div class="review__main-content">
-                  <div class="review__rating">
-                    <div class="review__stars">
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_half-star.png" alt="" />
-                    </div>
-                    <img src="images/icn_dots.png" alt="" />
-                  </div>
-                  <header class="review__header">
-                    <h3 class="review__author">Ethan R.</h3>
-                    <img src="images/icn_tick.png" alt="" />
-                  </header>
-                  <div class="review__body">
-                    <p>
-                      "This t-shirt is a must-have for anyone who appreciates
-                      good design. The minimalistic yet stylish pattern caught
-                      my eye, and the fit is perfect. I can see the designer's
-                      touch in every aspect of this shirt."
-                    </p>
-                  </div>
+            <div class="review">
+              <div class="review__rating">
+                <div class="review__stars">
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_half-star.png" alt="" />
                 </div>
+                <img src="images/icn_dots.png" alt="" />
               </div>
+              <div class="review__header">
+                <h3 class="review__author">Ethan R.</h3>
+                <img src="images/icn_tick.png" alt="" />
+              </div>
+              <p class="review__body">
+                "This t-shirt is a must-have for anyone who appreciates good
+                design. The minimalistic yet stylish pattern caught my eye, and
+                the fit is perfect. I can see the designer's touch in every
+                aspect of this shirt."
+              </p>
+              <p class="review__footer">Posted on August 16, 2023</p>
+            </div>
 
-              <footer class="review__footer">
-                <span>Posted on August 16, 2023</span>
-              </footer>
-            </article>
-            <article class="review">
-              <div class="review__content">
-                <div class="review__main-content">
-                  <div class="review__rating">
-                    <div class="review__stars">
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                    </div>
-                    <img src="images/icn_dots.png" alt="" />
-                  </div>
-                  <header class="review__header">
-                    <h3 class="review__author">Olivia P.</h3>
-                    <img src="images/icn_tick.png" alt="" />
-                  </header>
-                  <div class="review__body">
-                    <p>
-                      "As a UI/UX enthusiast, I value simplicity and
-                      functionality. This t-shirt not only represents those
-                      principles but also feels great to wear. It's evident that
-                      the designer poured their creativity into making this
-                      t-shirt stand out."
-                    </p>
-                  </div>
+            <div class="review">
+              <div class="review__rating">
+                <div class="review__stars">
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
                 </div>
+                <img src="images/icn_dots.png" alt="" />
               </div>
+              <div class="review__header">
+                <h3 class="review__author">Olivia P.</h3>
+                <img src="images/icn_tick.png" alt="" />
+              </div>
+              <p class="review__body">
+                "As a UI/UX enthusiast, I value simplicity and functionality.
+                This t-shirt not only represents those principles but also feels
+                great to wear. It's evident that the designer poured their
+                creativity into making this t-shirt stand out."
+              </p>
+              <p class="review__footer">Posted on August 17, 2023</p>
+            </div>
 
-              <footer class="review__footer">
-                <span>Posted on August 17, 2023</span>
-              </footer>
-            </article>
-            <article class="review">
-              <div class="review__content">
-                <div class="review__main-content">
-                  <div class="review__rating">
-                    <div class="review__stars">
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                    </div>
-                    <img src="images/icn_dots.png" alt="" />
-                  </div>
-                  <header class="review__header">
-                    <h3 class="review__author">Liam K.</h3>
-                    <img src="images/icn_tick.png" alt="" />
-                  </header>
-                  <div class="review__body">
-                    <p>
-                      "This t-shirt is a fusion of comfort and creativity. The
-                      fabric is soft, and the design speaks volumes about the
-                      designer's skill. It's like wearing a piece of art that
-                      reflects my passion for both design and fashion."
-                    </p>
-                  </div>
+            <div class="review">
+              <div class="review__rating">
+                <div class="review__stars">
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
                 </div>
+                <img src="images/icn_dots.png" alt="" />
               </div>
+              <div class="review__header">
+                <h3 class="review__author">Liam K.</h3>
+                <img src="images/icn_tick.png" alt="" />
+              </div>
+              <p class="review__body">
+                "This t-shirt is a fusion of comfort and creativity. The fabric
+                is soft, and the design speaks volumes about the designer's
+                skill. It's like wearing a piece of art that reflects my passion
+                for both design and fashion."
+              </p>
+              <p class="review__footer">Posted on August 18, 2023</p>
+            </div>
 
-              <footer class="review__footer">
-                <span>Posted on August 18, 2023</span>
-              </footer>
-            </article>
-            <article class="review">
-              <div class="review__content">
-                <div class="review__main-content">
-                  <div class="review__rating">
-                    <div class="review__stars">
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_star.png" alt="" />
-                      <img src="images/icn_half-star.png" alt="" />
-                    </div>
-                    <img src="images/icn_dots.png" alt="" />
-                  </div>
-                  <header class="review__header">
-                    <h3 class="review__author">Ava H.</h3>
-                    <img src="images/icn_tick.png" alt="" />
-                  </header>
-                  <div class="review__body">
-                    <p>
-                      "I'm not just wearing a t-shirt; I'm wearing a piece of
-                      design philosophy. The intricate details and thoughtful
-                      layout of the design make this shirt a conversation
-                      starter."
-                    </p>
-                  </div>
+            <div class="review">
+              <div class="review__rating">
+                <div class="review__stars">
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_star.png" alt="" />
+                  <img src="images/icn_half-star.png" alt="" />
                 </div>
+                <img src="images/icn_dots.png" alt="" />
               </div>
-
-              <footer class="review__footer">
-                <span>Posted on August 19, 2023</span>
-              </footer>
-            </article>
+              <div class="review__header">
+                <h3 class="review__author">Ava H.</h3>
+                <img src="images/icn_tick.png" alt="" />
+              </div>
+              <p class="review__body">
+                "I'm not just wearing a t-shirt; I'm wearing a piece of design
+                philosophy. The intricate details and thoughtful layout of the
+                design make this shirt a conversation starter."
+              </p>
+              <p class="review__footer">Posted on August 19, 2023</p>
+            </div>
           </div>
-          <div class="reviews__load-more">
-            <button>Load More Reviews</button>
-          </div>
+          <button class="reviews__load-more">Load More Reviews</button>
+        </section>
+
+        <section class="tab-content" id="product">
+          <p>This is product details content</p>
+        </section>
+        <section class="tab-content" id="faqs">
+          <p>Some FAQ content goes here...</p>
         </section>
 
         <section class="related-products">
           <h2 class="related-products__title">You might also like</h2>
-          <div class="related-products__list">
-            <article class="product-card">
-              <img
-                src="images/pic_polo-blue.png"
-                alt=""
-                class="product-card__image"
-              />
-              <div class="product-card__info">
-                <h4 class="product-card__title">Polo with Contrast Trims</h4>
-                <div class="product-card__rating">
-                  <div class="product-card__stars">
+          <button class="related-products__prev">&#8592;</button>
+          <div class="related-products__viewport">
+            <ul class="related-products__list">
+              <li class="product-card">
+                <a href=""
+                  ><div class="product-card__image">
                     <img
-                      src="images/icn_star.png"
+                      src="images/pic_polo-blue.png"
                       alt=""
-                      class="product-card__full-star"
-                    />
-                    <img
-                      src="images/icn_star.png"
-                      alt=""
-                      class="product-card__full-star"
-                    />
-                    <img
-                      src="images/icn_star.png"
-                      alt=""
-                      class="product-card__full-star"
-                    />
-                    <img
-                      src="images/icn_star.png"
-                      alt=""
-                      class="product-card__full-star"
+                      class="product-card__image"
                     />
                   </div>
+                  <div class="product-card__info">
+                    <h4 class="product-card__title">
+                      Polo with Contrast Trims
+                    </h4>
+                    <div class="product-card__rating">
+                      <div class="product-card__stars">
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                      </div>
 
-                  <p>4.0/5</p>
-                </div>
-                <div class="product-card__price">
-                  <p class="product-card__price-current">$212</p>
-                  <p class="product-card__price-old">$242</p>
-                  <p class="product-card__price-discount">-20%</p>
-                </div>
-              </div>
-            </article>
-            <article class="product-card">
-              <img
-                src="images/pic_t-shirt.png"
-                alt=""
-                class="product-card__image"
-              />
-              <div class="product-card__info">
-                <h4 class="product-card__title">Gradient Graphic T-shirt</h4>
-                <div class="product-card__rating">
-                  <div class="product-card__stars">
+                      <p>4.0/<span>5</span></p>
+                    </div>
+                    <div class="product-card__price">
+                      <p class="product-card__price-current">$212</p>
+                      <p class="product-card__price-old">$242</p>
+                      <p class="product-card__price-discount">-20%</p>
+                    </div>
+                  </div></a
+                >
+              </li>
+              <li class="product-card">
+                <a href=""
+                  ><div class="product-card__image">
                     <img
-                      src="images/icn_star.png"
+                      src="images/pic_t-shirt.png"
                       alt=""
-                      class="product-card__full-star"
-                    />
-                    <img
-                      src="images/icn_star.png"
-                      alt=""
-                      class="product-card__full-star"
-                    />
-                    <img
-                      src="images/icn_star.png"
-                      alt=""
-                      class="product-card__full-star"
-                    />
-
-                    <img
-                      src="images/icn_half-star.png"
-                      alt=""
-                      class="product-card__half-star"
+                      class="product-card__image"
                     />
                   </div>
+                  <div class="product-card__info">
+                    <h4 class="product-card__title">
+                      Gradient Graphic T-shirt
+                    </h4>
+                    <div class="product-card__rating">
+                      <div class="product-card__stars">
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
 
-                  <p>3.5/5</p>
-                </div>
-                <div class="product-card__price">
-                  <p class="product-card__price-current">$145</p>
-                </div>
-              </div>
-            </article>
-            <article class="product-card">
-              <img
-                src="images/pic_polo-tipping.png"
-                alt=""
-                class="product-card__image"
-              />
-              <div class="product-card__info">
-                <h4 class="product-card__title">Polo with Tipping Details</h4>
-                <div class="product-card__rating">
-                  <div class="product-card__stars">
+                        <img
+                          src="images/icn_half-star.png"
+                          alt=""
+                          class="product-card__half-star"
+                        />
+                      </div>
+
+                      <p>3.5/<span>5</span></p>
+                    </div>
+                    <div class="product-card__price">
+                      <p class="product-card__price-current">$145</p>
+                    </div>
+                  </div></a
+                >
+              </li>
+              <li class="product-card">
+                <a href="">
+                  <div class="product-card__image">
                     <img
-                      src="images/icn_star.png"
+                      src="images/pic_polo-tipping.png"
                       alt=""
-                      class="product-card__full-star"
-                    />
-                    <img
-                      src="images/icn_star.png"
-                      alt=""
-                      class="product-card__full-star"
-                    />
-                    <img
-                      src="images/icn_star.png"
-                      alt=""
-                      class="product-card__full-star"
-                    />
-                    <img
-                      src="images/icn_star.png"
-                      alt=""
-                      class="product-card__full-star"
-                    />
-                    <img
-                      src="images/icn_half-star.png"
-                      alt=""
-                      class="product-card__half-star"
+                      class="product-card__image"
                     />
                   </div>
+                  <div class="product-card__info">
+                    <h4 class="product-card__title">
+                      Polo with Tipping Details
+                    </h4>
+                    <div class="product-card__rating">
+                      <div class="product-card__stars">
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_half-star.png"
+                          alt=""
+                          class="product-card__half-star"
+                        />
+                      </div>
 
-                  <p>4.5/5</p>
-                </div>
-                <div class="product-card__price">
-                  <p class="product-card__price-current">$180</p>
-                </div>
-              </div>
-            </article>
-            <article class="product-card">
-              <img
-                src="images/pic_t-shirt-black.png"
-                alt=""
-                class="product-card__image"
-              />
-              <div class="product-card__info">
-                <h4 class="product-card__title">Black Striped T-shirt</h4>
-                <div class="product-card__rating">
-                  <div class="product-card__stars">
+                      <p>4.5/<span>5</span></p>
+                    </div>
+                    <div class="product-card__price">
+                      <p class="product-card__price-current">$180</p>
+                    </div>
+                  </div></a
+                >
+              </li>
+              <li class="product-card">
+                <a href="">
+                  <div class="product-card__image">
+                    <img src="images/pic_t-shirt-black.png" alt="" />
+                  </div>
+                  <div class="product-card__info">
+                    <h4 class="product-card__title">Black Striped T-shirt</h4>
+                    <div class="product-card__rating">
+                      <div class="product-card__stars">
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                      </div>
+
+                      <p>5.0/<span>5</span></p>
+                    </div>
+                    <div class="product-card__price">
+                      <p class="product-card__price-current">$120</p>
+                      <p class="product-card__price-old">$150</p>
+                      <p class="product-card__price-discount">-30%</p>
+                    </div>
+                  </div></a
+                >
+              </li>
+              <li class="product-card">
+                <a href=""
+                  ><div class="product-card__image">
                     <img
-                      src="images/icn_star.png"
+                      src="images/pic_polo-blue.png"
                       alt=""
-                      class="product-card__full-star"
-                    />
-                    <img
-                      src="images/icn_star.png"
-                      alt=""
-                      class="product-card__full-star"
-                    />
-                    <img
-                      src="images/icn_star.png"
-                      alt=""
-                      class="product-card__full-star"
-                    />
-                    <img
-                      src="images/icn_star.png"
-                      alt=""
-                      class="product-card__full-star"
-                    />
-                    <img
-                      src="images/icn_star.png"
-                      alt=""
-                      class="product-card__full-star"
+                      class="product-card__image"
                     />
                   </div>
+                  <div class="product-card__info">
+                    <h4 class="product-card__title">
+                      Polo with Contrast Trims
+                    </h4>
+                    <div class="product-card__rating">
+                      <div class="product-card__stars">
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                      </div>
 
-                  <p>5.0/5</p>
-                </div>
-                <div class="product-card__price">
-                  <p class="product-card__price-current">$120</p>
-                  <p class="product-card__price-old">$150</p>
-                  <p class="product-card__price-discount">-30%</p>
-                </div>
-              </div>
-            </article>
+                      <p>4.0/<span>5</span></p>
+                    </div>
+                    <div class="product-card__price">
+                      <p class="product-card__price-current">$212</p>
+                      <p class="product-card__price-old">$242</p>
+                      <p class="product-card__price-discount">-20%</p>
+                    </div>
+                  </div></a
+                >
+              </li>
+              <li class="product-card">
+                <a href=""
+                  ><div class="product-card__image">
+                    <img
+                      src="images/pic_t-shirt.png"
+                      alt=""
+                      class="product-card__image"
+                    />
+                  </div>
+                  <div class="product-card__info">
+                    <h4 class="product-card__title">
+                      Gradient Graphic T-shirt
+                    </h4>
+                    <div class="product-card__rating">
+                      <div class="product-card__stars">
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+
+                        <img
+                          src="images/icn_half-star.png"
+                          alt=""
+                          class="product-card__half-star"
+                        />
+                      </div>
+
+                      <p>3.5/<span>5</span></p>
+                    </div>
+                    <div class="product-card__price">
+                      <p class="product-card__price-current">$145</p>
+                    </div>
+                  </div></a
+                >
+              </li>
+              <li class="product-card">
+                <a href="">
+                  <div class="product-card__image">
+                    <img
+                      src="images/pic_polo-tipping.png"
+                      alt=""
+                      class="product-card__image"
+                    />
+                  </div>
+                  <div class="product-card__info">
+                    <h4 class="product-card__title">
+                      Polo with Tipping Details
+                    </h4>
+                    <div class="product-card__rating">
+                      <div class="product-card__stars">
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_half-star.png"
+                          alt=""
+                          class="product-card__half-star"
+                        />
+                      </div>
+
+                      <p>4.5/<span>5</span></p>
+                    </div>
+                    <div class="product-card__price">
+                      <p class="product-card__price-current">$180</p>
+                    </div>
+                  </div></a
+                >
+              </li>
+              <li class="product-card">
+                <a href="">
+                  <div class="product-card__image">
+                    <img src="images/pic_t-shirt-black.png" alt="" />
+                  </div>
+                  <div class="product-card__info">
+                    <h4 class="product-card__title">Black Striped T-shirt</h4>
+                    <div class="product-card__rating">
+                      <div class="product-card__stars">
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                        <img
+                          src="images/icn_star.png"
+                          alt=""
+                          class="product-card__full-star"
+                        />
+                      </div>
+
+                      <p>5.0/<span>5</span></p>
+                    </div>
+                    <div class="product-card__price">
+                      <p class="product-card__price-current">$120</p>
+                      <p class="product-card__price-old">$150</p>
+                      <p class="product-card__price-discount">-30%</p>
+                    </div>
+                  </div></a
+                >
+              </li>
+            </ul>
           </div>
+
+          <button class="related-products__next">&#8594;</button>
         </section>
       </div>
     </div>
+    <script src="js/script.js"></script>
   </body>
 </html>
