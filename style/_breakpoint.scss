@@ -1,0 +1,10 @@
+// $breakpoints: (
+//   $sm: 576px,
+//   $md: 768px,
+// );
+
+// @mixin respond($size) {
+//   @media (min-width: map-get($breakpoints, $size)) {
+//     @content;
+//   }
+// }
