@@ -45,12 +45,24 @@
           </ul>
           <div class="product-overview__details">
             <div class="product-overview__images">
-              <!-- <div class="product-overview__images-wrapper">
-                <img src="images/pic_t-shirt-main-1.png" alt="Product 1" />
-                <img src="images/pic_t-shirt-main-2.png" alt="Product 2" />
-                <img src="images/pic_t-shirt-main-3.png" alt="Product 3" />
+              <div class="product-overview__images-wrapper">
+                <div class="image-wrapper">
+                  <img src="images/pic_t-shirt-main-1.png" alt="Product 1" />
+                </div>
+                <img
+                  src="images/pic_t-shirt-main-2.png"
+                  alt="Product 2"
+                  class="image-wrapper"
+                />
+                <img
+                  src="images/pic_t-shirt-main-3.png"
+                  alt="Product 3"
+                  class="image-wrapper"
+                />
               </div>
-              <img src="images/pic_t-shirt-main-1.png" alt="Product main" /> -->
+              <div class="image-wrapper-main">
+                <img src="images/pic_t-shirt-main-1.png" alt="Product main" />
+              </div>
             </div>
             <div class="product-overview__info">
               <h1>One Life Graphic T-shirt</h1>
@@ -95,15 +107,17 @@
                   </button>
                 </div>
               </div>
-              <div>
+              <div class="product-overview__actions">
                 <form action="">
-                  <div>
-                    <button>-</button>
-                    <input type="number" name="" id="" />
-                    <button>+</button>
-                  </div>
+                  <button class="quantity-button-minus">
+                    <img src="images/icn_minus.png" alt="" />
+                  </button>
+                  <input type="text" name="" id="" />
+                  <button class="quantity-button-plus">
+                    <img src="images/icn_plus.png" alt="" />
+                  </button>
                 </form>
-                <button>Add to Cart</button>
+                <button class="add-to-cart-button">Add to Cart</button>
               </div>
             </div>
           </div>
@@ -926,7 +940,79 @@
 
           <button class="related-products__next">&#8594;</button>
         </section>
+        <div class="footer-form">
+          <p>STAY UPTO DATE ABOUT OUR LATEST OFFERS</p>
+          <form action="">
+            <div class="footer-form__input">
+              <figure><img src="images/icn_mail.png" alt="" /></figure>
+              <input type="email" placeholder="Enter your email address" />
+            </div>
+            <button class="footer-form__button">Subscribe to Newsletter</button>
+          </form>
+        </div>
       </div>
+      <footer class="footer">
+        <div class="footer-main">
+          <div class="footer-main__content">
+            <div class="footer-main__info">
+              <p class="footer-main__logo">SHOP.CO</p>
+              <p class="footer-main__description">
+                We have clothes that suits your style and which you’re proud to
+                wear. From women to men.
+              </p>
+              <div class="footer-main__socials">
+                <figure><img src="images/icn_twiter.png" alt="" /></figure>
+                <figure class="icon-fb">
+                  <img src="images/icn_fb.png" alt="" />
+                </figure>
+                <figure><img src="images/icn_instagram.png" alt="" /></figure>
+                <figure><img src="images/icn_github.png" alt="" /></figure>
+              </div>
+            </div>
+            <div class="footer-main__links">
+              <ul>
+                <h4>Company</h4>
+                <li>About</li>
+                <li>Features</li>
+                <li>Works</li>
+                <li>Career</li>
+              </ul>
+              <ul>
+                <h4>Help</h4>
+                <li>Customer Support</li>
+                <li>Delivery Details</li>
+                <li>Terms & Conditions</li>
+                <li>Privacy Policy</li>
+              </ul>
+              <ul>
+                <h4>FAQ</h4>
+                <li>Account</li>
+                <li>Manage Deliveries</li>
+                <li>Orders</li>
+                <li>Payments</li>
+              </ul>
+              <ul>
+                <h4>Resources</h4>
+                <li>Free eBooks</li>
+                <li>Development Tutorial</li>
+                <li>How to - Blog</li>
+                <li>Youtube Playlist</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-main__copyright">
+            <p>Shop.co © 2000-2023, All Rights Reserved</p>
+            <div class="footer-main__copyright-logo">
+              <figure><img src="images/icn_visa.png" alt="" /></figure>
+              <figure><img src="images/icn_mastercard.png" alt="" /></figure>
+              <figure><img src="images/icn_paypal.png" alt="" /></figure>
+              <figure><img src="images/icn_apay.png" alt="" /></figure>
+              <figure><img src="images/icn_gpay.png" alt="" /></figure>
+            </div>
+          </div>
+        </div>
+      </footer>
     </div>
     <script src="js/script.js"></script>
   </body>

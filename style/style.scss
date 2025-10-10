@@ -113,14 +113,17 @@ body {
   &__link {
     display: flex;
     gap: 12px;
+    margin-bottom: 36px;
   }
 
   &__details {
     display: flex;
-    gap: 40px;
   }
 
   &__info {
+    height: 100%;
+    margin-left: 40px;
+    max-width: 600px;
     h1 {
       font-size: 40px;
       font-weight: 700;
@@ -246,10 +249,109 @@ body {
       }
     }
   }
+
+  &__actions {
+    display: flex;
+    gap: 20px;
+    form {
+      max-width: 170px;
+      display: flex;
+      align-items: center;
+      background-color: #f0f0f0;
+      border-radius: 62px;
+
+      input {
+        width: 100%;
+        background-color: transparent;
+        border: none;
+        padding-top: 12px;
+        padding-bottom: 14px;
+        font-size: 16px;
+        font-weight: 400;
+        font-family: "Satoshi", sans-serif;
+        order: 2;
+      }
+
+      .quantity-button-minus,
+      .quantity-button-plus {
+        background-color: transparent;
+        border: none;
+        margin-left: 18px;
+        margin-right: 14px;
+        cursor: pointer;
+      }
+
+      .quantity-button-minus {
+        order: 1;
+      }
+
+      .quantity-button-plus {
+        order: 3;
+      }
+
+      input:focus {
+        outline: none;
+      }
+    }
+
+    .add-to-cart-button {
+      flex: 1;
+      background-color: black;
+      color: white;
+      border: none;
+      border-radius: 62px;
+      font-size: 16px;
+      font-weight: 500;
+      cursor: pointer;
+
+      &:hover {
+        background-color: #444444;
+      }
+    }
+  }
+
+  &__images {
+    display: flex;
+    gap: 14px;
+    max-width: 610px;
+    flex: 1;
+    &-wrapper {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(152px, 1fr));
+      gap: 14px;
+      .image-wrapper {
+        max-width: 152px;
+        max-height: 167px;
+        border-radius: 20px;
+        overflow: hidden;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          cursor: pointer;
+        }
+      }
+    }
+
+    .image-wrapper-main {
+      flex: 1;
+      max-height: 560px;
+      overflow: hidden;
+      border-radius: 20px;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  }
 }
 
 .links {
   margin-bottom: 24px;
+  margin-top: 80px;
 
   @media (max-width: 768px) {
     margin-bottom: 20px;
@@ -873,4 +975,211 @@ body {
 
 .tab-content.active {
   display: block;
+}
+
+.footer {
+  background-color: #f0f0f0;
+  margin-top: -98px;
+  position: relative;
+  z-index: 1;
+  padding-bottom: 88px;
+}
+
+.footer-form {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  border-radius: 20px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 36px 64px;
+  margin-top: 78px;
+  position: relative; // Thêm position để z-index hoạt động
+  z-index: 9999;
+  form {
+    max-width: 349px;
+    flex: 1;
+  }
+
+  p {
+    font-size: 40px;
+    font-weight: 700;
+    font-family: "IntegralCF", sans-serif;
+    color: white;
+    max-width: 551px;
+  }
+
+  &__input {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    gap: 12px;
+    padding-top: 12px;
+    padding-bottom: 14px;
+    padding-left: 16px;
+    border-radius: 62px;
+    figure {
+      width: 30px;
+      height: 20px;
+      padding-top: 2px;
+      overflow: hidden;
+      text-align: center;
+    }
+    input {
+      display: inline-block;
+      width: 100%;
+      border: none;
+      font-size: 16px;
+      font-weight: 400;
+      font-family: "Satoshi", sans-serif;
+      background-color: transparent;
+      &:focus {
+        outline: none;
+      }
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+
+    button {
+      flex: 1;
+    }
+  }
+
+  &__button {
+    width: 100%;
+    margin-top: 14px;
+    padding: 12px 0;
+    background-color: white;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 62px;
+    cursor: pointer;
+    &:hover {
+      background-color: #e0e0e0;
+    }
+  }
+}
+
+.footer-main {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding-top: 140px;
+
+  &__content {
+    display: flex;
+    gap: 113px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #0000001a;
+    margin-bottom: 25px;
+  }
+
+  &__info {
+    max-width: 248px;
+  }
+  &__logo {
+    font-size: 33px;
+    font-weight: 700;
+    font-family: "IntegralCF", sans-serif;
+    margin-bottom: 25px;
+  }
+
+  &__description {
+    font-size: 14px;
+    font-weight: 400;
+    color: #00000099;
+    margin-bottom: 35px;
+  }
+
+  &__links {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+  }
+
+  &__socials {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+
+    figure {
+      width: 35px;
+      height: 35px;
+      border: 1px solid #00000033;
+      background-color: white;
+      border-radius: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 9px;
+
+      img {
+        width: 65%;
+        height: 65%;
+        object-fit: contain;
+      }
+    }
+
+    .icon-fb {
+      background-color: #000;
+    }
+  }
+
+  &__links {
+    h4 {
+      font-size: 16px;
+      font-weight: 500;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      display: flex;
+      flex-direction: column;
+      row-gap: 15px;
+      li {
+        font-size: 16px;
+        font-weight: 400;
+        color: #00000099;
+      }
+    }
+  }
+
+  &__copyright {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    p {
+      font-size: 14px;
+      font-weight: 400;
+      color: #00000099;
+    }
+
+    &-logo {
+      display: flex;
+      gap: 12px;
+
+      figure {
+        width: 46px;
+        height: 30px;
+        background-color: white;
+        border-radius: 5px;
+        border: 0.22px solid #d6dce5;
+        padding: 9px 7px;
+        display: flex;
+        align-items: center;
+
+        img{
+          width: 100%;
+          height: 100%;
+          object-fit: contain;
+        }
+      }
+    }
+  }
 }
